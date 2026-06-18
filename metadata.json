@@ -1,0 +1,6 @@
+{
+  "name": "나노바나나 Image Studio",
+  "description": "AI 기반 이미지 합성, 복원, 스타일 변환 스튜디오",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
